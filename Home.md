@@ -1,1 +1,1 @@
-how can I use dns.c (more specificly pkt function in side of dns.c) as callback function of loop function in libpcap library?
+ 
